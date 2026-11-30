@@ -6,7 +6,7 @@ presented in a dashboard that is easy to review and explore.
 
 ## Dashboard preview
 
-![Profitability dashboard preview](dashboard-preview.png)
+![Profitability dashboard preview](./dashboard-preview.png)
 
 ## Open the interactive report
 
