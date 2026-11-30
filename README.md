@@ -1,6 +1,6 @@
 # ABC Company Profitability Dashboard | Power BI
 
-An interactive Power BI reportto help ABC Company review its profitability. The report gives business users a visual overview of financial performance and lets them use filters to investigate the results in more detail.
+An interactive Power BI report to help ABC Company review its profitability. The report gives business users a visual overview of financial performance and lets them use filters to investigate the results in more detail.
 
 ## Business objective
 
