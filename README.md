@@ -10,7 +10,7 @@ presented in a dashboard that is easy to review and explore.
 
 ## Open the interactive report
 
-1. Download [Profitability-Dashboard.pbix](Profitability-Dashboard.pbix).
+1. Download [Download the Power BI report](./Kenechi%20Ofomah-%20Profitability%20Dashboard.pbix)
 2. Open it in Microsoft Power BI Desktop.
 3. Use the report’s filters to explore the results.
 
